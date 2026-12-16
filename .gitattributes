@@ -1,0 +1,9 @@
+# Historical Hexo publish directory. These files are build output.
+*.html linguist-generated
+/atom.xml linguist-generated
+/search.xml linguist-generated
+/css/** linguist-generated
+# JavaScript distributed with the Melody theme and Algolia.
+# Original site sources live separately from this historical snapshot.
+/js/** linguist-vendored
+/assets/algolia/** linguist-vendored
